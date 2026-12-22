@@ -1,0 +1,41 @@
+{
+  "category": {
+    "zh": "MOS 模糊",
+    "en": "MOS Blur"
+  },
+  "name": {
+    "zh": "mos_散景",
+    "en": "mos_bokeh"
+  },
+  "description": {
+    "zh": "真实光学光圈散景模糊：支持圆形与 3–12 边形光圈叶片、圆润度、旋转、变形宽银幕拉伸、球差亮环、高光溢出阈值与增益、三档性能质量以及可选焦点遮罩图层。",
+    "en": "Physically inspired aperture bokeh blur: circular or 3–12 blade polygonal iris with roundness and rotation, anamorphic stretch, spherical-aberration ring edge, specular highlight threshold/gain, Fast/Medium/High quality modes, and an optional focus mask layer."
+  },
+  "groups": {
+    "散景核心": { "zh": "散景核心", "en": "Bokeh" },
+    "光圈形状": { "zh": "光圈形状", "en": "Aperture" },
+    "高光溢出": { "zh": "高光溢出", "en": "Highlights" },
+    "焦距遮罩": { "zh": "焦距遮罩", "en": "Focus Mask" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "radius": { "name": { "zh": "模糊半径 px", "en": "Blur Radius px" } },
+    "iris_blades": { "name": { "zh": "光圈叶片数", "en": "Iris Blades" } },
+    "iris_roundness": { "name": { "zh": "叶片圆润度 %", "en": "Iris Roundness %" } },
+    "iris_rotation": { "name": { "zh": "光圈旋转", "en": "Iris Rotation" } },
+    "aspect_ratio": { "name": { "zh": "变形宽高比", "en": "Aspect Ratio" } },
+    "ring_edge": { "name": { "zh": "边缘亮环 %", "en": "Ring Edge %" } },
+    "highlight_threshold": { "name": { "zh": "高光阈值 %", "en": "Highlight Threshold %" } },
+    "highlight_gain": { "name": { "zh": "高光增益 %", "en": "Highlight Gain %" } },
+    "quality": {
+      "name": { "zh": "质量", "en": "Quality" },
+      "options": {
+        "zh": ["快速", "均衡", "高质量"],
+        "en": ["Fast", "Medium", "High"]
+      }
+    },
+    "mask_layer": { "name": { "zh": "遮罩图层", "en": "Mask Layer" } },
+    "invert_mask": { "name": { "zh": "反转遮罩", "en": "Invert Mask" } },
+    "mix": { "name": { "zh": "混合 %", "en": "Mix %" } }
+  }
+}
